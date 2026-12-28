@@ -1,0 +1,18 @@
+# Terragrunt / Terraform working folders (the cache holds local state until a remote backend is enabled)
+.terragrunt-cache/
+.terraform/
+
+# State: never commit
+*.tfstate
+*.tfstate.*
+
+# Keys and secrets
+*.p8
+*.pem
+*.pub
+.env
+
+.DS_Store
+
+# Real people assigned an AI tier role by hand (ai_cost_mgmt); see the .example file
+environment/*/ai_cost_mgmt/manual_assignments.json
